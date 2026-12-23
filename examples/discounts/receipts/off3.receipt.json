@@ -1,0 +1,27 @@
+{
+  "id": "att_3c46ca59c56eba26411cc3fd",
+  "url": "https://rattlecloud.dev/attestations/att_3c46ca59c56eba26411cc3fd",
+  "algorithm": "Ed25519",
+  "key_id": "rc_ed25519_31de2485967895c6",
+  "public_key": "MCowBQYDK2VwAyEAoXefOZ3xoxP8wBnqCjzJHZeu8JM9OuF3s19jQofqpw0",
+  "payload": {
+    "v": 1,
+    "kind": "rattlecloud.proof.attestation",
+    "id": "att_3c46ca59c56eba26411cc3fd",
+    "status": "proved_build_succeeded",
+    "scope": "Rattle proved-mode build of submitted files only. No guarantee of contract completeness.",
+    "source_sha256": "be9314fa98e5030893dd64f77fb315ffa425d4525811580313751366b0cb41d3",
+    "crate_name": "program",
+    "file_count": 2,
+    "executable_sha256": "c81fd9cb0a5499d12c8022eab1e427517d3e00974e5ee6ce4c596818bdbb7533",
+    "executable_bytes": 79528,
+    "toolchain": {
+      "upstream_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "compiler_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
+    },
+    "compile_ms": 8887,
+    "issued_at": "2026-12-23T05:18:52.900Z"
+  },
+  "signature": "H-BakdsfJavCoD055BK9t39yMEEOWrd0ZQuTg-qFyV4SSPocrAjWzv_8HfC0ehY8PqZOy4kM9CK14pQp-DDgBg",
+  "signature_valid": true
+}

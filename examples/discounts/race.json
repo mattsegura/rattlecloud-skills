@@ -1,0 +1,45 @@
+{
+  "metric": "Synthetic contribution (USD)",
+  "direction": "max",
+  "rules": [
+    "discount-cap"
+  ],
+  "checks": [
+    "positive-margin"
+  ],
+  "candidates": [
+    {
+      "id": "off3",
+      "targets": {
+        "discount-cap": "off3"
+      },
+      "checks": {
+        "positive-margin": true
+      },
+      "sales": 3,
+      "score": 45
+    },
+    {
+      "id": "off5",
+      "targets": {
+        "discount-cap": "off5"
+      },
+      "checks": {
+        "positive-margin": true
+      },
+      "sales": 5,
+      "score": 65
+    },
+    {
+      "id": "off12",
+      "targets": {
+        "discount-cap": "off12"
+      },
+      "checks": {
+        "positive-margin": true
+      },
+      "sales": 12,
+      "score": 72
+    }
+  ]
+}

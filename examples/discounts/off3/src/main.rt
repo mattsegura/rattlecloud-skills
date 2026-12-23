@@ -1,0 +1,9 @@
+#![total]
+
+fn discount(price: u8) -> u8
+    ensures { result ≤ price × result ≤ 10 }
+{
+    if price < 3 { price } else { 3 }
+}
+
+fn main() {}
